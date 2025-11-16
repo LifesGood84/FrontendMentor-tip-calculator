@@ -1,0 +1,33 @@
+@use 'functions' as f;
+
+
+:root{
+    // COLORS
+    --c-white: hsl(0, 0%, 100%);
+    --c-black: hsl(0, 0%, 0%);
+    --c-grey-600: hsl(180, 25%, 32%);
+    --c-grey-550: hsl(180, 18%, 40%);
+    --c-grey-500: hsl(186, 14%, 43%);
+    --c-grey-400: hsl(184, 14%, 56%);
+    --c-grey-300: hsl(184, 19%, 68%);
+    --c-grey-200: hsl(185, 41%, 84%);
+    --c-grey-050: hsl(189, 41%, 97%);
+    --c-green-900: hsl(183, 100%, 15%);
+    --c-green-800: hsl(183, 85%, 21%);
+    --c-green-750: hsl(183, 79%, 24%);
+    --c-green-400: hsl(172, 67%, 45%);
+    --c-green-200: hsl(173, 61%, 77%);
+    --c-orange-400: hsl(13, 70%, 60%);
+
+    // SPACING
+    --spacing-00: f.rem(0);
+    --spacing-100: f.rem(8);
+    --spacing-200: f.rem(16);
+    --spacing-300: f.rem(24);
+    --spacing-400: f.rem(32);
+    --spacing-600: f.rem(48);
+    --spacing-1000: f.rem(80);
+    --spacing-1200: f.rem(96);
+    --spacing-1500: f.rem(120);
+    --spacing-1600: f.rem(128);
+}

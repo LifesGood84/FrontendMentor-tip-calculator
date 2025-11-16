@@ -1,0 +1,90 @@
+@use 'functions' as f;
+
+.tip{
+    display: flex;
+    flex-direction: column;
+    gap: f.rem(8);
+    
+    &__title{
+        color: var(--c-grey-500);
+        font-size: var(--text-5-font-size);
+        line-height: var(--text-5-line-height);
+        letter-spacing: var(--text-5-letter-spacing);
+    }
+
+    &__button-wrapper{
+        display: grid;
+        grid-template-columns: repeat(2, calc(50% - f.rem(8)));
+        //  repeat(3, calc((100% - 48px - 20px * 2) / 3))
+        gap: f.rem(16);
+
+        @media (min-width: f.em(608)) {
+            grid-template-columns: repeat(3, calc((100% - f.rem(16) * 2) / 3));
+            gap: f.rem(16)
+        }
+
+    }
+
+    &__button{
+
+        font-size: var(--text-3-font-size);
+        line-height: var(--text-3-line-height);
+        letter-spacing: var(--text-3-letter-spacing);
+
+        border: none;
+        border-radius: 5px;
+        background-color: var(--c-green-900);
+        color: var(--c-white);
+        padding-block: f.rem(6);
+        cursor: pointer;
+
+        &:hover{
+            background-color: var(--c-green-200);
+            color: var(--c-green-900);
+        }
+
+        &:focus{
+            background-color: var(--c-green-200);
+            color: var(--c-green-900);
+        }
+
+
+    }
+
+    &__custom{
+        border: none;
+        background-color: var(--c-grey-050);
+        border-radius: 5px;
+        font-size: var(--text-3-font-size);
+        line-height: var(--text-3-line-height);
+        letter-spacing: var(--text-3-letter-spacing);
+        text-align: center;
+        color: var(--c-grey-550);
+
+        &::placeholder{
+            font-size: var(--text-3-font-size);
+            line-height: var(--text-3-line-height);
+            letter-spacing: var(--text-3-letter-spacing);
+            color: var(--c-grey-550);
+            text-align: center;
+        }
+
+        // adding border
+        &:focus{
+            outline: 2px solid var(--c-green-400);
+            outline-offset: -2px;
+        }
+
+        // removes up and down arrows
+        &::-webkit-inner-spin-button,
+        &::-webkit-outer-spin-button{
+            -webkit-appearance: none;
+        }
+    }
+}
+
+// GETS APPLIED WITH JAVASCRIPT
+.active-button{
+    background-color: var(--c-green-200);
+    color: var(--c-green-900);
+}

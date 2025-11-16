@@ -1,0 +1,103 @@
+@use 'functions' as f;
+
+.input{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    // align-items: center;
+    gap: f.rem(8);
+
+    &__label{
+        color: var(--c-grey-500);
+        font-size: var(--text-5-font-size);
+        line-height: var(--text-5-line-height);
+        letter-spacing: var(--text-5-letter-spacing);
+    }
+
+    &__wrapper{
+        position: relative;
+
+        &::before{
+            content: '';
+            position: absolute;
+            // background: url('../assets/images/icon-dollar.svg');
+            background-repeat: no-repeat;
+            width: f.rem(11);
+            height: f.rem(16);
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+            margin-inline-start: f.rem(18.13);
+        }
+    }
+
+    &__wrapper-field{
+        font-size: var(--text-3-font-size);
+        line-height: var(--text-3-line-height);
+        letter-spacing: var(--text-3-letter-spacing);
+        background-color: var(--c-grey-050);
+        color: var(--c-green-900);
+        border: none;
+        padding: f.rem(8) f.rem(17);
+        border-radius: f.rem(5);
+        text-align: right;
+        width: 100%;
+        max-height: f.rem(48);
+
+        &::placeholder{
+            color: var(--c-green-950);
+            opacity: 35%;
+        }
+        
+        // removes up and down arrows
+        &::-webkit-inner-spin-button,
+        &::-webkit-outer-spin-button{
+            -webkit-appearance: none;
+        }
+
+        &:focus{
+            outline: 2px solid var(--c-green-400);
+            outline-offset: -2px;
+        }
+    }
+}
+
+
+.input.bill .input__wrapper::before{
+    background: url('../assets/images/icon-dollar.svg');
+}
+
+.input.people .input__wrapper::before{
+    background: url('../assets/images/icon-person.svg');
+    width: f.rem(13);
+    height: f.rem(16);
+}
+
+.input.people {
+    position: relative;
+}
+
+.error-outline{
+    outline: 2px solid var(--c-orange-400);
+    outline-offset: -2px;
+    
+    &:focus,
+    &:active{
+        outline: 2px solid var(--c-orange-400);
+        outline-offset: -2px;
+    }
+}
+
+.error-message::after{
+    content: "Can't be zero";
+    color: var(--c-orange-400);
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: var(--text-5-font-size);
+    line-height: var(--text-5-line-height);
+    letter-spacing: var(--text-5-letter-spacing);
+}

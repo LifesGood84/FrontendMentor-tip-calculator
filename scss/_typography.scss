@@ -1,0 +1,42 @@
+@use 'functions' as f;
+
+@font-face {
+  font-display: swap;
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../assets/fonts/space-mono-v17-latin-700.woff2') format('woff2');
+}
+
+html,
+button,
+input {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+}
+
+:root{
+  --text-1-font-size: #{f.rem(48)};
+  --text-1-line-height: 1.479;
+  --text-1-letter-spacing: #{f.rem(-1)};
+
+  --text-2-font-size: #{f.rem(32)};
+  --text-2-line-height: 1.469;
+  --text-2-letter-spacing: #{f.rem(-0.67)};
+
+  --text-3-font-size: #{f.rem(24)};
+  --text-3-line-height: 1.5;
+  --text-3-letter-spacing: #{f.rem(0)};
+
+  --text-4-font-size: #{f.rem(20)};
+  --text-4-line-height: 1.5;
+  --text-4-letter-spacing: #{f.rem(0)};
+
+  --text-5-font-size: #{f.rem(16)};
+  --text-5-line-height: 1.5;
+  --text-5-letter-spacing: #{f.rem(0)};
+
+  --text-6-font-size: #{f.rem(13)};
+  --text-6-line-height: 1.46;
+  --text-6-letter-spacing: #{f.rem(0)}; 
+}

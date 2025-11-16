@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon-32x32.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend-mentor-tip-calculator</title>
+  </head>
+  <body>
+    <img class="logo" src="./assets/images/logo.svg" alt="" width="86.66" height="53.14">
+    <div class="wrapper">
+      <div class="wrapper-inputs">
+        <div class="input bill" data-category="bill">
+          <label class="input__label" for="bill">Bill</label>
+          <div class="input__wrapper">
+            <input class="input__wrapper-field" id="bill-input" type="number" placeholder="0" name="bill">
+          </div>
+        </div>
+  
+        <div class="tip">
+          <p class="tip__title">Select Tip %</p>
+          <div class="tip__button-wrapper">
+            <button class="tip__button" data-value="0.05" tabindex="-1">5%</button>
+            <button class="tip__button" data-value="0.10" tabindex="-1">10%</button>
+            <button class="tip__button" data-value="0.15" tabindex="-1">15%</button>
+            <button class="tip__button" data-value="0.25" tabindex="-1">25%</button>
+            <button class="tip__button" data-value="0.50" tabindex="-1">50%</button>
+            <input class="tip__custom" type="number" placeholder="Custom">
+          </div>
+        </div>
+    
+        <div class="input people" data-category="people">
+          <label class="input__label" for="people">Number of People</label>
+          <div class="input__wrapper">
+            <input class="input__wrapper-field" id="people-input" type="number" placeholder="0" name="people">
+          </div>
+        </div>
+      </div>
+  
+      <div class="wrapper-summary">
+        <div class="output">
+          <div class="output__left-side">
+            <p class="output__left-side-top-row">Tip Amount</p>
+            <p class="output__left-side-bottom-row">/ person</p>
+          </div>
+          <p class="output__number" id="tip-per-person">$0.00</p>
+        </div>
+  
+        <div class="output">
+          <div class="output__left-side">
+            <p class="output__left-side-top-row">Total</p>
+            <p class="output__left-side-bottom-row">/ person</p>
+          </div>
+          <p class="output__number" id="total-per-person">$0.00</p>
+        </div>
+        <button class="output__button" id="reset-button">RESET</button>
+      </div>
+
+    </div>
+    
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
